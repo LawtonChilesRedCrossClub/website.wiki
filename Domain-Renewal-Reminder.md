@@ -33,4 +33,4 @@ If auto-renew is turned off, add a reminder 30 days before expiration.
   - Repo → Settings → Pages → confirm `www.lchsredcross.org` is set.  
   - Ensure **Enforce HTTPS** is checked.  
 
-_Last updated:_ __/__/____ by ______
+_Last updated:_ 8/24/2025 by Brandon
