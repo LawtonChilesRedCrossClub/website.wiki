@@ -3,7 +3,7 @@
 --------------------------------------------------
 **Website Wiki**
 
-- [Home](/)
+- [Home](Home)
 - [Domain Renewal Reminder](Domain-Renewal-Reminder)
 - ———
 - Quick How-Tos
