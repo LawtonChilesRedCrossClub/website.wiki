@@ -21,4 +21,4 @@
   - Root → redirect to `https://www.lchsredcross.org` (or ALIAS/ANAME to `www`)
 - Repo → Settings → **Pages** → confirm custom domain + **Enforce HTTPS**
 
-_Last updated:_ __/__/____ by ______
+_Last updated:_ 8/24/2025 by Brandon
