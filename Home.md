@@ -1,13 +1,3 @@
-
-GitHub Wiki Pages for LCHS Red Cross Club Website
-==================================================
-
-This file contains three ready-to-paste pages for your repo Wiki:
-- Home (main wiki page)
-- _Sidebar (persistent navigation)
-- Domain-Renewal-Reminder (critical renewal date page)
-
---------------------------------------------------
 🏠 Home (Wiki homepage)
 --------------------------------------------------
 # LCHS Red Cross Club — Website Wiki
