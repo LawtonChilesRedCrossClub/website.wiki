@@ -1,6 +1,6 @@
 
 --------------------------------------------------
-🏠 Home (Wiki homepage)
+# 🏠 Home (Wiki homepage)
 --------------------------------------------------
 # LCHS Red Cross Club — Website Wiki
 
