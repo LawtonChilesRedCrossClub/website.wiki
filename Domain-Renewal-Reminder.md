@@ -1,24 +1,36 @@
-# Domain Renewal Reminder
+# Domain Renewal Reminder (Porkbun + Cloudflare DNS)
 
 **Domain:** www.lchsredcross.org  
-**Registrar:** Cloudflare (club Gmail: lchsredcrossclub@gmail.com)  
-**Cost:** ~$10/year (no markup)
+**Registrar:** Porkbun (account email: lchsredcrossclub@gmail.com)  
+**DNS:** Cloudflare (Free plan, linked to Porkbun via nameservers)  
+**Cost:** ~$10.72/year (after ~$6.68 first year)  
+
+---
 
 ## Next Renewal
 - **Next renewal due:** __________________ (MM/DD/YYYY)
 
-> Update this line after every renewal. If auto-renew is off, add a reminder 30 days before the date.
+👉 Update this line every year after renewal.  
+If auto-renew is turned off, add a reminder 30 days before expiration.  
+
+---
 
 ## Renewal Steps (Quick)
-1. Log in at Cloudflare using **club Gmail**.
-2. Add/update payment method (advisor/club card).
-3. Renew the domain (or re-enable auto-renew).
-4. Verify the site loads at `https://www.lchsredcross.org` and HTTPS is enforced.
+1. Log in to Porkbun using **club Gmail**.  
+2. Go to **Domain Management → Billing**.  
+3. Ensure auto-renew is enabled OR manually renew before due date.  
+4. Verify that DNSSEC and nameservers (Cloudflare) remain correct.  
+5. Test the site at `https://www.lchsredcross.org` to confirm it still works.  
+
+---
 
 ## If Something Breaks
-- Check DNS:
-  - `CNAME` for `www` → `<org>.github.io`
-  - Root → redirect to `https://www.lchsredcross.org` (or ALIAS/ANAME to `www`)
-- Repo → Settings → **Pages** → confirm custom domain + **Enforce HTTPS**
+- **Website not loading?**
+  - Confirm domain is still active in Porkbun.  
+  - In Cloudflare DNS, check that `CNAME` for `www` → `<org>.github.io`.  
+  - Ensure `lchsredcross.org` redirects to `www.lchsredcross.org`.  
+- **HTTPS not working?**
+  - Repo → Settings → Pages → confirm `www.lchsredcross.org` is set.  
+  - Ensure **Enforce HTTPS** is checked.  
 
-_Last updated:_ 8/24/2025 by Brandon
+_Last updated:_ __/__/____ by ______
