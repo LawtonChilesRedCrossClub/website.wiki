@@ -1,7 +1,4 @@
---------------------------------------------------
-⏰ Domain-Renewal-Reminder
---------------------------------------------------
-# Domain Renewal Reminder
+# ⏰ Domain Renewal Reminder
 
 **Domain:** www.lchsredcross.org  
 **Registrar:** Cloudflare (club Gmail: lchsredcrossclub@gmail.com)  
