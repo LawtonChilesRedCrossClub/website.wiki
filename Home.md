@@ -1,7 +1,7 @@
 
 --------------------------------------------------
 🏠 Home (Wiki homepage)
-
+--------------------------------------------------
 # LCHS Red Cross Club — Website Wiki
 
 Welcome! This wiki is the **playbook** for maintaining the club website.
