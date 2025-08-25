@@ -6,6 +6,7 @@
 - [Home](Home)
 - [Domain Renewal Reminder](Domain-Renewal-Reminder)
 - [DNS Records Template](DNS-Records-Template)
+- [DNSSEC Setup](DNSSEC-Setup)
 - ———
 - Quick How-Tos
   - [Update Officers](Home#-common-tasks)
