@@ -65,9 +65,7 @@ Purpose: Ensures all visitors are redirected to the secure www version.
 Checklist After Setup
 --------------------------------------------------
 [ ] Verify DNS records match this template in Cloudflare.
-
 [ ] Enable DNSSEC in Cloudflare → copy DS record to Porkbun.
-
 [ ] In GitHub Repo → Settings → Pages → Custom Domain = www.lchsredcross.org.
 [ ] Enforce HTTPS (GitHub Pages).
 
@@ -75,5 +73,7 @@ Checklist After Setup
 Notes
 --------------------------------------------------
 • Always keep all 4 A records — they provide reliability and performance.
+
 • CNAME must always point to the org GitHub Pages domain (not full repo URL).
+
 • Do not delete these records unless replacing with an updated GitHub Pages config.
