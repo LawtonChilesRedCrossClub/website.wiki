@@ -1,4 +1,4 @@
-# ✅ Domain & Site Verification Checklist
+# ✅ Domain & Site Verification Master Checklist
 
 This page ensures that after setup, renewal, or changes to DNS,
 the website is correctly configured with DNS, HTTPS, and DNSSEC enabled.
