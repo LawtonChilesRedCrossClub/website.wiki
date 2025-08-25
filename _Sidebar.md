@@ -12,6 +12,7 @@
 - [Cost & Setup Guide](Cost-&-Setup-Guide)
 - [Web Team Onboarding](Web-Team-Onboarding)
 - ["DNS Check in Progress" Quick Guide]("DNS-Check-in-Progress"-Quick-Guide)
+- [Roles of Porkbun, Cloudflare, and GitHub](Roles-of-Porkbun,-Cloudflare,-and-GitHub)
 - ———
 - Quick How-Tos
   - [Update Officers](Home#-common-tasks)
