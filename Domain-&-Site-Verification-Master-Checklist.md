@@ -21,6 +21,8 @@ the website is correctly configured with DNS, HTTPS, and DNSSEC enabled.
   - `www.lchsredcross.org` → CNAME → `lawtonchilesredcrossclub.github.io`  
   - `lchsredcross.org` → resolves to GitHub IPs above  
 
+📖 If propagation is slow or results are inconsistent, read the [🌍 DNS Propagation Guide](DNS-Propagation-Guide) to understand why and what to do.
+
 ---
 
 ## Step 2 — Verify HTTPS & GitHub Pages
@@ -79,6 +81,7 @@ If GitHub shows **“DNS Check in Progress”** or **HTTPS unavailable** for mor
 
 5. **Still failing?**
    - Test with [DNS Checker](https://dnschecker.org).  
+   - Read the [🌍 DNS Propagation Guide](DNS-Propagation-Guide) to confirm whether it’s just a delay.  
    - Open a GitHub Pages support ticket if DNS records are correct but verification fails.  
 
 ---
