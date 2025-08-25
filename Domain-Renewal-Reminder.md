@@ -8,7 +8,7 @@
 ---
 
 ## Next Renewal
-- **Next renewal due:** __________________ (MM/DD/YYYY)
+- **Next renewal due:** 8/24/2025 (MM/DD/YYYY)
 
 👉 Update this line every year after renewal.  
 If auto-renew is turned off, add a reminder 30 days before expiration.  
