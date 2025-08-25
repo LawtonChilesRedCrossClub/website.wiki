@@ -13,7 +13,7 @@
 - [Web Team Onboarding](Web-Team-Onboarding)
 - ["DNS Check in Progress" Quick Guide]("DNS-Check-in-Progress"-Quick-Guide)
 - [Roles of Porkbun, Cloudflare, and GitHub](Roles-of-Porkbun,-Cloudflare,-and-GitHub)
-- ———
+- [DNS Propagation Guide](DNS-Propagation-Guide)
 - Quick How-Tos
   - [Update Officers](Home#-common-tasks)
   - [Add Events](Home#-common-tasks)
