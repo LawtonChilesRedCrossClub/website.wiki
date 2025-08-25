@@ -8,7 +8,7 @@
 ---
 
 ## Next Renewal
-- **Next renewal due:** 8/24/2025 (MM/DD/YYYY)
+- **Next renewal due:** 8/24/2026 (MM/DD/YYYY)
 
 👉 Update this line every year after renewal.  
 If auto-renew is turned off, add a reminder 30 days before expiration.  
@@ -55,6 +55,7 @@ After completing the renewal, follow the steps in the [✅ Domain & Site Verific
 - **HTTPS not working?**  
   - Repo → Settings → Pages → confirm `www.lchsredcross.org` is set.  
   - Ensure **Enforce HTTPS** is checked.  
+  - See [🚑 GitHub Pages Custom Domain Troubleshooting](Verification-Checklist-With-Troubleshooting) for step-by-step fixes.  
 
 - **DNSSEC errors?**  
   - Re-check DS record in Porkbun matches values in Cloudflare.  
