@@ -1,3 +1,4 @@
+# 🔐 DNSSEC Setup
 This page explains how to enable and configure **DNSSEC** (Domain Name System Security Extensions)
 for the LCHS Red Cross Club domain (`lchsredcross.org`) using **Porkbun** (registrar) and **Cloudflare** (DNS host).
 
