@@ -1,10 +1,11 @@
 LCHS Red Cross Club — DNS Records Template
-(Cloudflare DNS + GitHub Pages)
+
+(Cloudflare DNS + GitHub Pages setup)
 ==================================================
 
 Purpose
 -------
-This template provides the exact DNS records required to connect
+This template provides the exact DNS records and redirect rules required to connect
 the LCHS Red Cross Club domain (lchsredcross.org) to GitHub Pages.
 
 Keep this document in the repo for future Web Team members.
@@ -28,7 +29,6 @@ TTL:      Auto
 
 Purpose:  Points the www subdomain to GitHub Pages site.
 
-
 A Records (root domain)
 -----------------------
 Type:     A
@@ -36,7 +36,6 @@ Type:     A
 Name:     @
 
 IPv4 Addresses:
-
   - 185.199.108.153
 
   - 185.199.109.153
@@ -51,15 +50,23 @@ TTL:      Auto
 
 Purpose:  Ensures lchsredcross.org (without www) resolves to GitHub Pages.
 
-Optional Redirect (recommended)
--------------------------------
-Cloudflare Redirect Rule:
+--------------------------------------------------
+Redirect Rule (root → www)
+--------------------------------------------------
+Set up in Cloudflare → Rules → Redirect Rules:
 
-  If URL = http://lchsredcross.org/* or https://lchsredcross.org/*
+- Rule Name: Redirect root to www
 
-  Forward to = https://www.lchsredcross.org/$1
+- If incoming requests match:
+  • Hostname equals lchsredcross.org
 
-Purpose:  Redirects all root traffic to secure www version.
+- Then:
+
+  • Forwarding URL (301 Permanent Redirect)
+
+  • Destination: https://www.lchsredcross.org/$1
+
+Purpose: Ensures all visitors are redirected to the secure www version.
 
 --------------------------------------------------
 Checklist After Setup
