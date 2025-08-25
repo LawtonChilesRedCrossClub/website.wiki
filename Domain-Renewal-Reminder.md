@@ -1,4 +1,4 @@
-# Domain Renewal Reminder (Porkbun + Cloudflare DNS)
+# 📅 Domain Renewal Reminder (Porkbun + Cloudflare DNS)
 
 **Domain:** www.lchsredcross.org  
 **Registrar:** Porkbun (account email: lchsredcrossclub@gmail.com)  
@@ -19,10 +19,11 @@ If auto-renew is turned off, add a reminder 30 days before expiration.
 1. Log in to Porkbun using **club Gmail**.  
 2. Go to **Domain Management → Billing**.  
 3. Ensure auto-renew is enabled OR manually renew before due date.  
-4. Verify that DNSSEC and nameservers (Cloudflare) remain correct.  
-5. Confirm DNS records in Cloudflare:  
+4. Verify that Cloudflare nameservers are still active.  
+5. Verify that DNSSEC is still enabled in Cloudflare and DS record exists in Porkbun.  
+6. Confirm DNS records in Cloudflare match template:  
    - CNAME: `www → lawtonchilesredcrossclub.github.io`  
-   - A records (root domain):  
+   - A records (root):  
      • @ → 185.199.108.153  
      • @ → 185.199.109.153  
      • @ → 185.199.110.153  
@@ -30,7 +31,17 @@ If auto-renew is turned off, add a reminder 30 days before expiration.
 
 ⚠️ Always include **all four A records** — they provide redundancy and performance.  
 
-6. Test the site at `https://www.lchsredcross.org` to confirm it still works.  
+---
+
+## Verification After Renewal
+After completing the renewal, use the **Verification Checklist** page in the Wiki.  
+
+- [ ] Confirm DNS records are correct in Cloudflare  
+- [ ] Confirm HTTPS lock icon (🔒) on https://www.lchsredcross.org  
+- [ ] Confirm root domain redirects to www  
+- [ ] Confirm DNSSEC shows as enabled in both Cloudflare and Porkbun  
+- [ ] Test site on both desktop and mobile  
+- [ ] Update this page with renewal date and verification notes  
 
 ---
 
@@ -43,5 +54,11 @@ If auto-renew is turned off, add a reminder 30 days before expiration.
 - **HTTPS not working?**  
   - Repo → Settings → Pages → confirm `www.lchsredcross.org` is set.  
   - Ensure **Enforce HTTPS** is checked.  
+
+- **DNSSEC errors?**  
+  - Re-check DS record in Porkbun matches values in Cloudflare.  
+  - Use [DNSViz](https://dnsviz.net) to confirm chain of trust.  
+
+---
 
 _Last updated:_ 8/24/2025 by Brandon
