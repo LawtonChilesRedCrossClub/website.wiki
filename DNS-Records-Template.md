@@ -37,11 +37,8 @@ Name:     @
 
 IPv4 Addresses:
   - 185.199.108.153
-
   - 185.199.109.153
-
   - 185.199.110.153
-
   - 185.199.111.153
 
 Proxy:    Proxied (orange cloud)
@@ -56,14 +53,10 @@ Redirect Rule (root → www)
 Set up in Cloudflare → Rules → Redirect Rules:
 
 - Rule Name: Redirect root to www
-
 - If incoming requests match:
   • Hostname equals lchsredcross.org
-
 - Then:
-
   • Forwarding URL (301 Permanent Redirect)
-
   • Destination: https://www.lchsredcross.org/$1
 
 Purpose: Ensures all visitors are redirected to the secure www version.
@@ -76,14 +69,11 @@ Checklist After Setup
 [ ] Enable DNSSEC in Cloudflare → copy DS record to Porkbun.
 
 [ ] In GitHub Repo → Settings → Pages → Custom Domain = www.lchsredcross.org.
-
 [ ] Enforce HTTPS (GitHub Pages).
 
 --------------------------------------------------
 Notes
 --------------------------------------------------
 • Always keep all 4 A records — they provide reliability and performance.
-
 • CNAME must always point to the org GitHub Pages domain (not full repo URL).
-
 • Do not delete these records unless replacing with an updated GitHub Pages config.
