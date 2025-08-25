@@ -7,7 +7,7 @@
 - [Domain Renewal Reminder](Domain-Renewal-Reminder)
 - [DNS Records Template](DNS-Records-Template)
 - [DNSSEC Setup](DNSSEC-Setup)
-- [Domain & Site Verification Checklist](Domain-&-Site-Verification-Checklist)
+- [Domain & Site Verification Master Checklist](Domain-&-Site-Verification-Master-Checklist)
 - ———
 - Quick How-Tos
   - [Update Officers](Home#-common-tasks)
