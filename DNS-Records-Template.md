@@ -64,13 +64,10 @@ Purpose: Ensures all visitors are redirected to the secure www version.
 --------------------------------------------------
 Checklist After Setup
 --------------------------------------------------
-[] Verify DNS records match this template in Cloudflare.
-
-[] Enable DNSSEC in Cloudflare → copy DS record to Porkbun.
-
-[] In GitHub Repo → Settings → Pages → Custom Domain = www.lchsredcross.org.
-
-[] Enforce HTTPS (GitHub Pages).
+- [ ] Verify DNS records match this template in Cloudflare.
+- [ ] Enable DNSSEC in Cloudflare → copy DS record to Porkbun.
+- [ ] In GitHub Repo → Settings → Pages → Custom Domain = www.lchsredcross.org.
+- [ ] Enforce HTTPS (GitHub Pages).
 
 --------------------------------------------------
 Notes
