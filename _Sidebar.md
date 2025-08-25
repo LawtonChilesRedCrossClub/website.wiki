@@ -5,6 +5,7 @@
 
 - [Home](Home)
 - [Domain Renewal Reminder](Domain-Renewal-Reminder)
+- [Domain Management Guide](Domain-Management-Guide)
 - [DNS Records Template](DNS-Records-Template)
 - [DNSSEC Setup](DNSSEC-Setup)
 - [Domain & Site Verification Master Checklist](Domain-&-Site-Verification-Master-Checklist)
