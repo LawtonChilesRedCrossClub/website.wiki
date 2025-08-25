@@ -17,30 +17,37 @@ Step 1 — Log Into Cloudflare
 3. In the left sidebar, click **Rules → Redirect Rules**.
 
 --------------------------------------------------
-Step 2 — Add Redirect from Root to WWW
+Step 2 — Rule #1: Redirect HTTP → HTTPS
 --------------------------------------------------
-1. Click **Create Rule** or select the template **Redirect from root to WWW**.
+1. Click **Create Rule**.
 2. Configure the rule as follows:
-   - If **hostname equals** `lchsredcross.org`
-   - Then **Forwarding URL (301 Permanent Redirect)** → Destination:
-     https://www.lchsredcross.org/$1
+   - Rule Name: Redirect HTTP to HTTPS
+   - If incoming requests match: Wildcard pattern
+   - Request URL: `http://*`
+   - Then: Redirect to target URL:
+       https://{hostname}{uri}
+   - Status Code: 301 (Permanent Redirect)
+   - Preserve query string: ON
+3. Place at: **First / Top** in rule order.
+4. Save and Deploy.
 
-3. Save and Deploy.
-
-Purpose: Ensures all requests to `lchsredcross.org` redirect to `www.lchsredcross.org`.
+Purpose: Ensures all traffic always uses HTTPS (secure lock 🔒).
 
 --------------------------------------------------
-Step 3 — Add Redirect from HTTP to HTTPS
+Step 3 — Rule #2: Redirect Root → WWW
 --------------------------------------------------
-1. Create a second rule using the **Redirect from HTTP to HTTPS** template.
+1. Click **Create Rule** (or use the "Redirect from root to WWW" template).
 2. Configure the rule as follows:
-   - If protocol = HTTP
-   - Then **Forwarding URL (301 Permanent Redirect)** → Destination:
-     https://{hostname}{uri}
+   - Rule Name: Redirect root to WWW
+   - If incoming requests match: Hostname equals `lchsredcross.org`
+   - Then: Redirect to target URL:
+       https://www.lchsredcross.org/$1
+   - Status Code: 301 (Permanent Redirect)
+   - Preserve query string: ON
+3. Place this rule after the HTTP → HTTPS rule.
+4. Save and Deploy.
 
-3. Save and Deploy.
-
-Purpose: Ensures all traffic uses HTTPS (secure lock 🔒).
+Purpose: Ensures that visitors typing `lchsredcross.org` are always sent to `www.lchsredcross.org`.
 
 --------------------------------------------------
 Step 4 — Test Redirects
@@ -48,12 +55,14 @@ Step 4 — Test Redirects
 After rules are active, test in a browser:
 
 - http://lchsredcross.org → https://www.lchsredcross.org
-- http://www.lchsredcross.org → https://www.lchsredcross.org
+- http://www.lchsredcross.org/gallery → https://www.lchsredcross.org/gallery
 - https://lchsredcross.org/events → https://www.lchsredcross.org/events
 
 --------------------------------------------------
 Notes
 --------------------------------------------------
-• Use **301 Permanent Redirect** (not 302) so browsers remember the redirect.
-• Always keep these two rules enabled for security and consistency.
-• Redirect rules are processed in order. Place the "Root → WWW" rule above others if needed.
+• Always use **301 Permanent Redirect** so browsers remember the redirect.
+• Rule Order is critical: 
+  1. HTTP → HTTPS
+  2. Root → WWW
+• Redirect rules are processed in order from top to bottom. If rules are out of order, visitors may see the wrong redirect.
