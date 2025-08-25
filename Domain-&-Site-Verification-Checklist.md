@@ -83,4 +83,21 @@ If GitHub shows **“DNS Check in Progress”** or **HTTPS unavailable** for mor
 
 ---
 
+## 🔒 Final HTTPS Setup (Cloudflare + GitHub)
+Before finishing verification, check both Cloudflare and GitHub settings:  
+
+### In Cloudflare  
+- [ ] SSL/TLS → Encryption mode = **Full**  
+- [ ] **Always Use HTTPS** = ON  
+- [ ] **Automatic HTTPS Rewrites** = ON  
+
+### In GitHub Pages  
+- [ ] Repo → Settings → Pages → Custom Domain = `www.lchsredcross.org`  
+- [ ] **Enforce HTTPS** = checked  
+- [ ] Visit `https://www.lchsredcross.org` and confirm green lock (🔒)  
+
+✅ With both sides configured, your site is fully HTTPS-secured.  
+
+---
+
 ✅ Once all steps pass, your site will be live, secure, and using HTTPS.
