@@ -1,4 +1,3 @@
-==================================================
 LCHS Red Cross Club — Redirect Rules Setup (Cloudflare)
 ==================================================
 
@@ -58,5 +57,3 @@ Notes
 • Use **301 Permanent Redirect** (not 302) so browsers remember the redirect.
 • Always keep these two rules enabled for security and consistency.
 • Redirect rules are processed in order. Place the "Root → WWW" rule above others if needed.
-
-End of Guide
