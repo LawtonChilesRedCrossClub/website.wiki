@@ -11,6 +11,7 @@
 - [Domain & Site Verification Master Checklist](Domain-&-Site-Verification-Master-Checklist)
 - [Cost & Setup Guide](Cost-&-Setup-Guide)
 - [Web Team Onboarding](Web-Team-Onboarding)
+- ["DNS Check in Progress" Quick Guide]("DNS-Check-in-Progress"-Quick-Guide)
 - ———
 - Quick How-Tos
   - [Update Officers](Home#-common-tasks)
