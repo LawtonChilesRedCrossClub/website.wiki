@@ -8,6 +8,7 @@
 - [DNS Records Template](DNS-Records-Template)
 - [DNSSEC Setup](DNSSEC-Setup)
 - [Domain & Site Verification Master Checklist](Domain-&-Site-Verification-Master-Checklist)
+- [Cost & Setup Guide](Cost-&-Setup-Guide)
 - ———
 - Quick How-Tos
   - [Update Officers](Home#-common-tasks)
