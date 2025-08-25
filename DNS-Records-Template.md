@@ -17,30 +17,48 @@ Required DNS Records
 CNAME Record (www subdomain)
 ----------------------------
 Type:     CNAME
+
 Name:     www
+
 Target:   lawtonchilesredcrossclub.github.io
+
 Proxy:    Proxied (orange cloud)
+
 TTL:      Auto
+
 Purpose:  Points the www subdomain to GitHub Pages site.
+
 
 A Records (root domain)
 -----------------------
 Type:     A
+
 Name:     @
+
 IPv4 Addresses:
+
   - 185.199.108.153
+
   - 185.199.109.153
+
   - 185.199.110.153
+
   - 185.199.111.153
+
 Proxy:    Proxied (orange cloud)
+
 TTL:      Auto
+
 Purpose:  Ensures lchsredcross.org (without www) resolves to GitHub Pages.
 
 Optional Redirect (recommended)
 -------------------------------
 Cloudflare Redirect Rule:
+
   If URL = http://lchsredcross.org/* or https://lchsredcross.org/*
+
   Forward to = https://www.lchsredcross.org/$1
+
 Purpose:  Redirects all root traffic to secure www version.
 
 --------------------------------------------------
