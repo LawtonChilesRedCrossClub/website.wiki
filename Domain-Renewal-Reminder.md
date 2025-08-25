@@ -21,6 +21,7 @@ If auto-renew is turned off, add a reminder 30 days before expiration.
 3. Ensure auto-renew is enabled OR manually renew before due date.  
 4. Verify that Cloudflare nameservers are still active.  
 5. Verify that DNSSEC is still enabled in Cloudflare and DS record exists in Porkbun.  
+   - See [🔐 DNSSEC Setup](DNSSEC-Setup) for instructions.  
 6. Confirm DNS records in Cloudflare match template:  
    - CNAME: `www → lawtonchilesredcrossclub.github.io`  
    - A records (root):  
@@ -34,7 +35,7 @@ If auto-renew is turned off, add a reminder 30 days before expiration.
 ---
 
 ## Verification After Renewal
-After completing the renewal, use the **Verification Checklist** page in the Wiki.  
+After completing the renewal, follow the steps in the [✅ Domain & Site Verification Checklist](Domain-&-Site-Verification-Checklist).  
 
 - [ ] Confirm DNS records are correct in Cloudflare  
 - [ ] Confirm HTTPS lock icon (🔒) on https://www.lchsredcross.org  
