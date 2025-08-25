@@ -71,9 +71,7 @@ your domain's DNS records. It ensures that visitors always reach the correct ver
 
 ## 🔄 Verification Checklist
 - [ ] Cloudflare shows **DNSSEC: Enabled**  
-
 - [ ] Porkbun DNSSEC page has the DS record saved  
-
 - [ ] `https://dnsviz.net/` shows a secure chain of trust for `lchsredcross.org`  
 
 ---
